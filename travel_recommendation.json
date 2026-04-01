@@ -1,0 +1,128 @@
+{
+  "countries": [
+    {
+      "id": 1,
+      "name": "Japan",
+      "capital": "Tokyo",
+      "imageUrl": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&q=80",
+      "description": "A land of ancient temples, futuristic cities, and breathtaking mountain landscapes.",
+      "timezone": "Asia/Tokyo",
+      "currency": "JPY",
+      "language": "Japanese"
+    },
+    {
+      "id": 2,
+      "name": "France",
+      "capital": "Paris",
+      "imageUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80",
+      "description": "Romance, art, cuisine, and the iconic Eiffel Tower await in the heart of Europe.",
+      "timezone": "Europe/Paris",
+      "currency": "EUR",
+      "language": "French"
+    },
+    {
+      "id": 3,
+      "name": "Brazil",
+      "capital": "Brasília",
+      "imageUrl": "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=600&q=80",
+      "description": "Vibrant culture, lush Amazon rainforests, and stunning Carnival celebrations.",
+      "timezone": "America/Sao_Paulo",
+      "currency": "BRL",
+      "language": "Portuguese"
+    },
+    {
+      "id": 4,
+      "name": "Australia",
+      "capital": "Canberra",
+      "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80",
+      "description": "Iconic Sydney Opera House, vast outback, and the Great Barrier Reef adventure.",
+      "timezone": "Australia/Sydney",
+      "currency": "AUD",
+      "language": "English"
+    }
+  ],
+  "beaches": [
+    {
+      "id": 5,
+      "name": "Bali",
+      "country": "Indonesia",
+      "imageUrl": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80",
+      "description": "Tropical paradise with stunning rice terraces, spiritual temples, and crystal waters.",
+      "timezone": "Asia/Makassar",
+      "currency": "IDR",
+      "language": "Balinese"
+    },
+    {
+      "id": 6,
+      "name": "Maldives",
+      "country": "Maldives",
+      "imageUrl": "https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=600&q=80",
+      "description": "Overwater bungalows, crystal-clear lagoons, and the most pristine beaches on earth.",
+      "timezone": "Indian/Maldives",
+      "currency": "MVR",
+      "language": "Dhivehi"
+    },
+    {
+      "id": 7,
+      "name": "Santorini",
+      "country": "Greece",
+      "imageUrl": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=600&q=80",
+      "description": "White-washed cliffs, blue-domed churches, and golden sunsets over the Aegean Sea.",
+      "timezone": "Europe/Athens",
+      "currency": "EUR",
+      "language": "Greek"
+    },
+    {
+      "id": 8,
+      "name": "Phuket",
+      "country": "Thailand",
+      "imageUrl": "https://images.unsplash.com/photo-1506665531195-3566af2b4dfa?w=600&q=80",
+      "description": "Emerald waters, lively nightlife, and exotic Thai culture on a stunning island.",
+      "timezone": "Asia/Bangkok",
+      "currency": "THB",
+      "language": "Thai"
+    }
+  ],
+  "temples": [
+    {
+      "id": 9,
+      "name": "Angkor Wat",
+      "country": "Cambodia",
+      "imageUrl": "https://images.unsplash.com/photo-1508009603885-50cf7c8dd0d5?w=600&q=80",
+      "description": "The world's largest religious monument, an ancient Khmer temple rising from the jungle.",
+      "timezone": "Asia/Phnom_Penh",
+      "currency": "KHR",
+      "language": "Khmer"
+    },
+    {
+      "id": 10,
+      "name": "Machu Picchu",
+      "country": "Peru",
+      "imageUrl": "https://images.unsplash.com/photo-1526392060635-9d6019884377?w=600&q=80",
+      "description": "The ancient Incan citadel perched high in the Andes Mountains of Peru.",
+      "timezone": "America/Lima",
+      "currency": "PEN",
+      "language": "Spanish"
+    },
+    {
+      "id": 11,
+      "name": "Petra",
+      "country": "Jordan",
+      "imageUrl": "https://images.unsplash.com/photo-1539768942893-daf53e448371?w=600&q=80",
+      "description": "The rose-red city carved into rock by the Nabataeans, a true wonder of the ancient world.",
+      "timezone": "Asia/Amman",
+      "currency": "JOD",
+      "language": "Arabic"
+    },
+    {
+      "id": 12,
+      "name": "Taj Mahal",
+      "country": "India",
+      "imageUrl": "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=600&q=80",
+      "description": "An ivory-white marble mausoleum and symbol of eternal love in Agra, India.",
+      "timezone": "Asia/Kolkata",
+      "currency": "INR",
+      "language": "Hindi"
+    }
+  ]
+}
